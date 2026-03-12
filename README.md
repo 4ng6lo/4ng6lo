@@ -1,16 +1,39 @@
 ## Hi there 👋
 
-<!--
-**4ng6lo/4ng6lo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Olá, eu sou o 4ng6lo
 
-Here are some ideas to get you started:
+🎓 Estudante de Programação
+🏫 Aluno da **ETEC - Centro Paula Souza - Antônio Furlan**
+🎮 Futuro **Game Developer**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Sobre mim
+
+Sou um estudante de programação apaixonado por tecnologia e desenvolvimento de jogos.
+Atualmente estudo na **ETEC Antônio Furlan**, onde estou desenvolvendo minhas habilidades em programação e lógica.
+
+Meu objetivo é me tornar um **Game Developer**, criando jogos e experiências interativas.
+
+---
+
+## 🧠 Atualmente aprendendo
+
+* Lógica de programação
+* Desenvolvimento de jogos
+* Linguagens de programação
+* Ferramentas para desenvolvimento
+
+---
+
+## 🎯 Objetivos
+
+* 📚 Aprender mais sobre programação
+* 🎮 Desenvolver meus próprios jogos
+* 🧩 Trabalhar na área de **Game Development**
+* 🚀 Evoluir como programador
+
+---
+
+⭐ Sempre aprendendo e evoluindo!
+
